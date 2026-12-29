@@ -1,0 +1,46 @@
+# Build artifacts
+*.egg-info/
+*.egg
+dist/
+build/
+.eggs/
+
+# Bytecode / caches
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+*.log
+
+# Streamlit
+.streamlit/
+
+# Local artifacts / temporary uploads
+*.csv
+*.npz
+*.npy
+*.json

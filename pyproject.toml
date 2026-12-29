@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vectorforge"
+version = "0.1.0"
+description = "A from-scratch vector search engine (Brute-Force + IVF) in Python + NumPy."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "numpy>=1.24.0",
+]
+
+[project.optional-dependencies]
+web = ["streamlit>=1.45", "plotly>=5.20", "pandas>=2.0"]
+
+[project.scripts]
+vectorforge = "vectorforge.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["vectorforge*"]
